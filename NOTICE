@@ -1,0 +1,68 @@
+SPDX-FileCopyrightText: 2026 TwinOdometer Contributors
+SPDX-License-Identifier: Apache-2.0
+
+TwinOdometer
+Copyright 2026 TwinOdometer Contributors. Original implementation: Apache-2.0.
+
+Synthetic cohort: health-records-v1, Open Science Foundation (Opening Science),
+CC BY 4.0. Copied from Opening-Science/open-weights-health,
+benchmarks/public/health-records-v1/records.json. The selection and arrangement
+remain CC BY 4.0. The upstream project code is MIT; none of that Python code
+is incorporated. The unmodified source SHA-256 is in data/provenance.json.
+The upstream notice is preserved in data/source_notice.md.
+data/source_notice.md is reproduced verbatim from Opening-Science/open-weights-health and locked by SHA-256; its references to "this folder", scripts/tools, and the AI-agent paragraph describe only that upstream dataset folder, not TwinOdometer's source tree.
+
+FHIR fixtures: Opening-Science/twin-llm, Copyright 2026 Open Science Stiftung
+(Open Science Foundation), Apache-2.0. Patient fixtures were supplied via
+Opening-Science/open-twin@24179d8de0e38ca579adde55db65d13926ac6bac.
+The blood-pressure and clinical fixtures were hand-made by TwinLLM in 2026.
+TwinLLM's recursive canonical JSON and prev_hash + JSON SHA-256 convention
+in packages/audit/hash.ts is reimplemented for compatible JSON values.
+
+Generation recipe: Opening-Science/opentwin-synthea, Copyright (c) 2026 Open
+Science Foundation (Opening Science), MIT. Its generator is not distributed.
+MITRE Synthea v4.0.0, The MITRE Corporation, Apache-2.0, generated the cohort.
+Jason Walonoski et al., Synthea: An approach, method, and software mechanism
+for generating synthetic patients and the synthetic electronic health care
+record, JAMIA 25(3), 230-238 (2018), doi:10.1093/jamia/ocx079.
+All 120 records and all FHIR fixtures describe synthetic people.
+
+LOINC: This material contains content from LOINC (http://loinc.org). LOINC is
+copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers
+Names and Codes (LOINC) Committee and is available at no cost under the license
+at http://loinc.org/license. LOINC® is a registered United States trademark of
+Regenstrief Institute, Inc.
+
+SNOMED CT: Terms in synthetic condition/visit names and fixture codes are owned
+by SNOMED International and retain its terms (https://www.snomed.org/get-snomed).
+The Foundation's CC BY 4.0 offer covers its own work, not these terminologies.
+The original Synthea/Foundation notices are preserved in data/source_notice.md.
+
+RxNorm: This product uses publicly available data courtesy of the U.S. National
+Library of Medicine (NLM), National Institutes of Health, Department of Health
+and Human Services; NLM is not responsible for the product and does not endorse
+or recommend this or any other product. Names reflect Synthea v4.0.0.
+
+UCUM: Unit codes are copyright Regenstrief Institute, Inc.; https://ucum.org/license.
+
+Synthetic benchmark and unit table: benchmarks/public/health-records-v1/health-records-v1.json
+(84-item privacy family, data/open_weights_health_privacy_84.json) and config.json
+(26-analyte conversion factors, data/open_weights_health_config.json) from
+Opening-Science/open-weights-health (commit de76f30), MIT / CC BY 4.0.
+
+Local open-weight LLM transcripts: data/qwen3_06b_privacy84_raw.json,
+data/qwen3_06b_multiturn_nl.json, and data/gemma4_e4b_multiturn_nl.json were
+generated locally on synthetic records using qwen3:0.6b and gemma4:e4b (weights
+and SHA-256 provenance recorded in data/provenance.json, seed=7301,
+temperature=0.0, think=false), licensed CC BY 4.0.
+
+The original open-twin patient fixture content retains its MIT notice, reproduced
+in LICENSES/MIT.txt. The TwinLLM fixture distribution and additions retain
+Apache-2.0 terms. These notices preserve both sources of rights.
+
+Public synthetic free-text corpus: 300 unfiltered SmolLM2-360M demo answers
+(30 synthetic target persons x 10 turns) published under CC0-1.0 at commit
+218270c2af5e26513927187c8b89fb90912c5084 in
+Tang-Lab-Rutgers/health-twin-disclosure-audit. The transcript bytes are preserved
+in data/tang_lab_unfiltered_300.json with SHA-256 provenance; no code from that
+repository is incorporated.

@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026 TwinOdometer Contributors
+# SPDX-License-Identifier: Apache-2.0
+cff-version: 1.2.0
+message: "Please cite this software and credit the synthetic data sources in NOTICE."
+title: "TwinOdometer: Studying Cumulative Disclosure and Checking Sharing Decisions in Synthetic Health-Twin Answers"
+type: software
+version: 0.3.0
+date-released: 2026-12-05
+authors:
+  - name: "TwinOdometer Contributors"
+license: Apache-2.0
+abstract: "A standard-library Python reference implementation and offline browser instrument for action-inclusive finite-channel conditional Pointwise Maximal Leakage accounting, unit-invariant clinical semantic span extraction, history-measurable randomized coarsening, and standalone hash-only exact-rational receipt verification with independent Python and JavaScript verifiers."

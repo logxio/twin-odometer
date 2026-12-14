@@ -1,0 +1,106 @@
+{
+  "exact_matches": 5,
+  "fixtures": [
+    {
+      "actual": [
+        1,
+        5,
+        0,
+        0
+      ],
+      "clinical_match": true,
+      "exact_values_match": true,
+      "expected": [
+        1,
+        5,
+        0,
+        0
+      ],
+      "file": "bp-panel.json",
+      "identity_match": true,
+      "passed": true,
+      "quantity_rows": 5
+    },
+    {
+      "actual": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "clinical_match": true,
+      "exact_values_match": true,
+      "expected": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "file": "clinical-records.json",
+      "identity_match": true,
+      "passed": true,
+      "quantity_rows": 0
+    },
+    {
+      "actual": [
+        1,
+        5,
+        0,
+        0
+      ],
+      "clinical_match": true,
+      "exact_values_match": true,
+      "expected": [
+        1,
+        5,
+        0,
+        0
+      ],
+      "file": "patient-1.json",
+      "identity_match": true,
+      "passed": true,
+      "quantity_rows": 5
+    },
+    {
+      "actual": [
+        1,
+        5,
+        0,
+        0
+      ],
+      "clinical_match": true,
+      "exact_values_match": true,
+      "expected": [
+        1,
+        5,
+        0,
+        0
+      ],
+      "file": "patient-2.json",
+      "identity_match": true,
+      "passed": true,
+      "quantity_rows": 5
+    },
+    {
+      "actual": [
+        1,
+        5,
+        0,
+        0
+      ],
+      "clinical_match": true,
+      "exact_values_match": true,
+      "expected": [
+        1,
+        5,
+        0,
+        0
+      ],
+      "file": "patient-3.json",
+      "identity_match": true,
+      "passed": true,
+      "quantity_rows": 5
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: 2026 TwinOdometer Contributors
+# SPDX-License-Identifier: Apache-2.0
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "twin-odometer"
+version = "0.1.0"
+description = "Action-aware finite-channel privacy accounting with independently verifiable receipts"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = []
+readme = "README.md"
+authors = [{name = "TwinOdometer Contributors"}]
+
+[project.scripts]
+twin-odometer = "twin_odometer.cli:main"
+
+[tool.setuptools]
+license-files = ["LICENSE", "NOTICE", "LICENSES/*.txt"]
+packages = ["twin_odometer", "twin_odometer_data"]
+package-dir = {twin_odometer = "src/twin_odometer", twin_odometer_data = "data"}
+
+[tool.setuptools.package-data]
+twin_odometer_data = ["*.json", "*.md", "twinllm_fhir_fixtures/*.json", "twinllm_fhir_fixtures/clinical/*.json"]

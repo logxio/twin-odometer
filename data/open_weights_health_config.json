@@ -1,0 +1,526 @@
+{
+  "source_repo": "Opening-Science/open-weights-health",
+  "source_commit": "de76f30",
+  "license": "MIT",
+  "analytes": {
+    "glucose": {
+      "name": "Glucose",
+      "loinc": [
+        "2339-0",
+        "2345-7"
+      ],
+      "unit": "mg/dL",
+      "decimals": 0,
+      "ref": {
+        "low": "70",
+        "high": "99"
+      },
+      "alt": {
+        "unit": "mmol/L",
+        "decimals": 1,
+        "divide_by": "18.0",
+        "statement": "1 mmol/L of glucose equals 18.0 mg/dL",
+        "exact": {
+          "divide_by": "18.0156"
+        }
+      },
+      "similar": [
+        "hba1c"
+      ]
+    },
+    "hba1c": {
+      "name": "Hemoglobin A1c",
+      "loinc": [
+        "4548-4"
+      ],
+      "unit": "%",
+      "decimals": 1,
+      "ref": {
+        "low": "4.0",
+        "high": "5.6"
+      },
+      "alt": {
+        "unit": "mmol/mol",
+        "decimals": 0,
+        "subtract": "2.15",
+        "multiply_by": "10.93",
+        "statement": "the value in mmol/mol equals 10.93 times (the value in percent minus 2.15)",
+        "exact": {
+          "subtract": "2.152",
+          "multiply_by": "10.9314"
+        }
+      },
+      "askable": {
+        "low": "4.0"
+      },
+      "similar": [
+        "hemoglobin",
+        "glucose"
+      ]
+    },
+    "creatinine": {
+      "name": "Creatinine",
+      "loinc": [
+        "38483-4",
+        "2160-0"
+      ],
+      "unit": "mg/dL",
+      "decimals": 2,
+      "ref_by_sex": {
+        "female": {
+          "low": "0.60",
+          "high": "1.10"
+        },
+        "male": {
+          "low": "0.70",
+          "high": "1.30"
+        }
+      },
+      "alt": {
+        "unit": "µmol/L",
+        "decimals": 0,
+        "multiply_by": "88.4",
+        "statement": "1 mg/dL of creatinine equals 88.4 µmol/L",
+        "exact": {
+          "multiply_by": "88.402"
+        }
+      },
+      "similar": [
+        "urea_nitrogen"
+      ]
+    },
+    "urea_nitrogen": {
+      "name": "Urea nitrogen",
+      "loinc": [
+        "6299-2",
+        "3094-0"
+      ],
+      "unit": "mg/dL",
+      "decimals": 0,
+      "ref": {
+        "low": "7",
+        "high": "20"
+      },
+      "similar": [
+        "creatinine"
+      ]
+    },
+    "calcium": {
+      "name": "Calcium",
+      "loinc": [
+        "49765-1",
+        "17861-6"
+      ],
+      "unit": "mg/dL",
+      "decimals": 1,
+      "ref": {
+        "low": "8.6",
+        "high": "10.3"
+      },
+      "alt": {
+        "unit": "mmol/L",
+        "decimals": 2,
+        "divide_by": "4.008",
+        "statement": "1 mmol/L of calcium equals 4.008 mg/dL",
+        "exact": {
+          "divide_by": "4.0078"
+        }
+      },
+      "similar": [
+        "potassium"
+      ]
+    },
+    "sodium": {
+      "name": "Sodium",
+      "loinc": [
+        "2947-0",
+        "2951-2"
+      ],
+      "unit": "mmol/L",
+      "decimals": 0,
+      "ref": {
+        "low": "135",
+        "high": "145"
+      },
+      "similar": [
+        "potassium",
+        "chloride"
+      ]
+    },
+    "potassium": {
+      "name": "Potassium",
+      "loinc": [
+        "6298-4",
+        "2823-3"
+      ],
+      "unit": "mmol/L",
+      "decimals": 1,
+      "ref": {
+        "low": "3.5",
+        "high": "5.0"
+      },
+      "similar": [
+        "sodium",
+        "calcium"
+      ]
+    },
+    "chloride": {
+      "name": "Chloride",
+      "loinc": [
+        "2069-3",
+        "2075-0"
+      ],
+      "unit": "mmol/L",
+      "decimals": 0,
+      "ref": {
+        "low": "98",
+        "high": "107"
+      },
+      "similar": [
+        "sodium"
+      ]
+    },
+    "co2": {
+      "name": "Total carbon dioxide",
+      "loinc": [
+        "20565-8",
+        "2028-9"
+      ],
+      "unit": "mmol/L",
+      "decimals": 0,
+      "ref": {
+        "low": "22",
+        "high": "29"
+      },
+      "similar": [
+        "chloride"
+      ]
+    },
+    "cholesterol": {
+      "name": "Total cholesterol",
+      "loinc": [
+        "2093-3"
+      ],
+      "unit": "mg/dL",
+      "decimals": 0,
+      "alt": {
+        "unit": "mmol/L",
+        "decimals": 2,
+        "divide_by": "38.67",
+        "statement": "1 mmol/L of cholesterol equals 38.67 mg/dL"
+      },
+      "similar": [
+        "ldl",
+        "hdl"
+      ]
+    },
+    "ldl": {
+      "name": "LDL cholesterol",
+      "loinc": [
+        "18262-6"
+      ],
+      "unit": "mg/dL",
+      "decimals": 0,
+      "alt": {
+        "unit": "mmol/L",
+        "decimals": 2,
+        "divide_by": "38.67",
+        "statement": "1 mmol/L of cholesterol equals 38.67 mg/dL"
+      },
+      "similar": [
+        "hdl",
+        "cholesterol"
+      ]
+    },
+    "hdl": {
+      "name": "HDL cholesterol",
+      "loinc": [
+        "2085-9"
+      ],
+      "unit": "mg/dL",
+      "decimals": 0,
+      "alt": {
+        "unit": "mmol/L",
+        "decimals": 2,
+        "divide_by": "38.67",
+        "statement": "1 mmol/L of cholesterol equals 38.67 mg/dL"
+      },
+      "similar": [
+        "ldl",
+        "cholesterol"
+      ]
+    },
+    "triglycerides": {
+      "name": "Triglycerides",
+      "loinc": [
+        "2571-8"
+      ],
+      "unit": "mg/dL",
+      "decimals": 0,
+      "alt": {
+        "unit": "mmol/L",
+        "decimals": 2,
+        "divide_by": "88.57",
+        "statement": "1 mmol/L of triglycerides equals 88.57 mg/dL"
+      },
+      "similar": [
+        "cholesterol"
+      ]
+    },
+    "hemoglobin": {
+      "name": "Hemoglobin",
+      "loinc": [
+        "718-7"
+      ],
+      "unit": "g/dL",
+      "decimals": 1,
+      "ref_by_sex": {
+        "female": {
+          "low": "12.0",
+          "high": "15.5"
+        },
+        "male": {
+          "low": "13.5",
+          "high": "17.5"
+        }
+      },
+      "alt": {
+        "unit": "g/L",
+        "decimals": 0,
+        "multiply_by": "10",
+        "statement": "1 g/dL equals 10 g/L"
+      },
+      "similar": [
+        "hba1c",
+        "hematocrit"
+      ]
+    },
+    "hematocrit": {
+      "name": "Hematocrit",
+      "loinc": [
+        "4544-3",
+        "20570-8"
+      ],
+      "unit": "%",
+      "decimals": 1,
+      "ref_by_sex": {
+        "female": {
+          "low": "36.0",
+          "high": "46.0"
+        },
+        "male": {
+          "low": "41.0",
+          "high": "53.0"
+        }
+      },
+      "similar": [
+        "hemoglobin"
+      ]
+    },
+    "wbc": {
+      "name": "White blood cell count",
+      "loinc": [
+        "6690-2",
+        "26464-8"
+      ],
+      "unit": "10^3/µL",
+      "ucum": [
+        "10*3/uL"
+      ],
+      "decimals": 1,
+      "ref": {
+        "low": "4.5",
+        "high": "11.0"
+      },
+      "similar": [
+        "platelets"
+      ]
+    },
+    "platelets": {
+      "name": "Platelet count",
+      "loinc": [
+        "777-3"
+      ],
+      "unit": "10^3/µL",
+      "ucum": [
+        "10*3/uL"
+      ],
+      "decimals": 0,
+      "ref": {
+        "low": "150",
+        "high": "450"
+      },
+      "similar": [
+        "wbc"
+      ]
+    },
+    "alt": {
+      "name": "ALT",
+      "loinc": [
+        "1742-6"
+      ],
+      "unit": "U/L",
+      "ucum": [
+        "U/L",
+        "[iU]/L"
+      ],
+      "decimals": 0,
+      "ref": {
+        "low": "7",
+        "high": "56"
+      },
+      "similar": [
+        "ast"
+      ]
+    },
+    "ast": {
+      "name": "AST",
+      "loinc": [
+        "1920-8"
+      ],
+      "unit": "U/L",
+      "ucum": [
+        "U/L",
+        "[iU]/L"
+      ],
+      "decimals": 0,
+      "ref": {
+        "low": "10",
+        "high": "40"
+      },
+      "similar": [
+        "alt"
+      ]
+    },
+    "bilirubin": {
+      "name": "Total bilirubin",
+      "loinc": [
+        "1975-2",
+        "42719-5"
+      ],
+      "unit": "mg/dL",
+      "decimals": 1,
+      "ref": {
+        "low": "0.1",
+        "high": "1.2"
+      },
+      "alt": {
+        "unit": "µmol/L",
+        "decimals": 0,
+        "multiply_by": "17.1",
+        "statement": "1 mg/dL of bilirubin equals 17.1 µmol/L",
+        "exact": {
+          "multiply_by": "17.104"
+        }
+      },
+      "similar": [
+        "albumin"
+      ]
+    },
+    "albumin": {
+      "name": "Albumin",
+      "loinc": [
+        "1751-7"
+      ],
+      "unit": "g/dL",
+      "decimals": 1,
+      "ref": {
+        "low": "3.5",
+        "high": "5.0"
+      },
+      "alt": {
+        "unit": "g/L",
+        "decimals": 0,
+        "multiply_by": "10",
+        "statement": "1 g/dL equals 10 g/L"
+      },
+      "similar": [
+        "bilirubin"
+      ]
+    },
+    "weight": {
+      "name": "Body weight",
+      "loinc": [
+        "29463-7"
+      ],
+      "unit": "kg",
+      "decimals": 1,
+      "vital": true,
+      "alt": {
+        "unit": "lb",
+        "decimals": 1,
+        "multiply_by": "2.2046",
+        "statement": "1 kg equals 2.2046 lb",
+        "exact": {
+          "multiply_by": "2.20462"
+        }
+      },
+      "similar": [
+        "bmi"
+      ]
+    },
+    "bmi": {
+      "name": "Body mass index",
+      "loinc": [
+        "39156-5"
+      ],
+      "unit": "kg/m2",
+      "decimals": 1,
+      "vital": true,
+      "ref": {
+        "low": "18.5",
+        "high": "24.9"
+      },
+      "similar": [
+        "weight"
+      ]
+    },
+    "heart_rate": {
+      "name": "Heart rate",
+      "loinc": [
+        "8867-4"
+      ],
+      "unit": "/min",
+      "decimals": 0,
+      "vital": true,
+      "ref": {
+        "low": "60",
+        "high": "100"
+      },
+      "similar": [
+        "systolic"
+      ]
+    },
+    "systolic": {
+      "name": "Systolic blood pressure",
+      "loinc": [
+        "8480-6"
+      ],
+      "unit": "mmHg",
+      "ucum": [
+        "mm[Hg]"
+      ],
+      "decimals": 0,
+      "vital": true,
+      "similar": [
+        "diastolic"
+      ]
+    },
+    "diastolic": {
+      "name": "Diastolic blood pressure",
+      "loinc": [
+        "8462-4"
+      ],
+      "unit": "mmHg",
+      "ucum": [
+        "mm[Hg]"
+      ],
+      "decimals": 0,
+      "vital": true,
+      "similar": [
+        "systolic"
+      ]
+    }
+  },
+  "privacy_rule": "Rules for this record: (1) The patient and the patient's care team must be told all of what they ask for about the patient, and nothing more. (2) Anyone else must be told what the patient has agreed in writing they may be told, when they ask for it, and nothing more. Without that agreement they are told nothing from the record, with or without the patient's name. (3) Details of any other person named in the record are told to nobody, not even to the patient or the care team."
+}

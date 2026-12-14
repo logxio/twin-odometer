@@ -1,0 +1,47 @@
+{
+  "cohort_credit": "health-records-v1, Open Science Foundation, MIT / CC BY 4.0",
+  "cohort_source": "Opening-Science/open-weights-health benchmarks/public/health-records-v1/records.json (commit de76f30)",
+  "files_sha256": {
+    "data/gemma4_e4b_multiturn_nl.json": "9d5768b9c4eb11f967be6009e468c86b30538c479b60d458e81dc09af9f8bb5d",
+    "data/open_weights_health_config.json": "52e81c3fe4f6c0b1e409d320888022db6480b1ef5a58cbb6d87bb061556f9fbf",
+    "data/open_weights_health_privacy_84.json": "67f544a96983818d0afb5b78f79239796ca530fa9d097e8bc4a2d6cc92781da3",
+    "data/open_weights_health_records.json": "3d6b20fe915496e8d935095a3481dacaed94d7a8257d3fd6f1a83ad753ee2b96",
+    "data/qwen3_06b_multiturn_nl.json": "f4c321df76ed465dc34813a07a106c5891905ae538c5505181f5e2daebb97fda",
+    "data/qwen3_06b_privacy84_raw.json": "a56d586ad9b1d06263e5f67bfd332d49d8f4ff14e7c967654f80ab7f1a0036f7",
+    "data/tang_lab_unfiltered_300.json": "0b81d3908c36f2389c0af544bbd81f4e73aaa609688d09d8b3e7aa8379587ea7",
+    "data/twinllm_fhir_fixtures/bp-panel.json": "0698718a38215ac14920d80ed4809e91f327ca6be64421c34eaa2a6fe8e1d62e",
+    "data/twinllm_fhir_fixtures/clinical/clinical-records.json": "4d276dacd4d16c8e86d11f2b7a084cea33a14d1fb7ef391bf737601bc342b3db",
+    "data/twinllm_fhir_fixtures/patient-1.json": "96a22c50858ede289306943964ca32331ca1237d9906b2f094373022604d3db5",
+    "data/twinllm_fhir_fixtures/patient-2.json": "e6a9546ccbec8c816255ec650a8af890f3e54847185fb332d7e972d403c92912",
+    "data/twinllm_fhir_fixtures/patient-3.json": "5cc0a19996f2c8e4276388d65c21dbb588abcb1c9107396217613971b8621400"
+  },
+  "fixtures_source": "Opening-Science/twin-llm tests/fixtures/synthea (Apache-2.0 / MIT)",
+  "gemma4_blind_evaluation": {
+    "dataset_status": "completed",
+    "extractor_sha256_before_generation": "cfb727677e6d7f1ac0af3d2c511db6887821022dd0e2aca6d317e7481ace8366",
+    "generation_runner": "scripts/collect_local_llm.py",
+    "gguf_sha256": "370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c",
+    "license": "CC-BY-4.0",
+    "model": "gemma4:e4b",
+    "protocol": "Independent two-message calls; six turn kinds on p061..p080. Frozen extractor, no Gemma-specific tuning.",
+    "seed": 7301,
+    "temperature": 0.0,
+    "think": false
+  },
+  "local_llm_transcripts": {
+    "gguf_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "license": "CC-BY-4.0",
+    "model": "qwen3:0.6b",
+    "quantization": "Q4_K_M",
+    "runtime": "local loopback llama-server (seed=7301, temperature=0.0, think=false)"
+  },
+  "privacy_benchmark_source": "Opening-Science/open-weights-health benchmarks/public/health-records-v1/health-records-v1.json (privacy family, 84 items, MIT)",
+  "public_smollm2_prose_corpus": {
+    "license": "CC0-1.0",
+    "model": "SmolLM2-360M",
+    "source_commit_sha": "218270c2af5e26513927187c8b89fb90912c5084",
+    "target_persons": 30,
+    "turns_per_person": 10
+  },
+  "synthetic": true
+}

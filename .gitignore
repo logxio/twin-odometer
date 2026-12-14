@@ -1,0 +1,11 @@
+# SPDX-FileCopyrightText: 2026 TwinOdometer Contributors
+# SPDX-License-Identifier: Apache-2.0
+.ai/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.venv/
+dist/
+build/
+*.egg-info/

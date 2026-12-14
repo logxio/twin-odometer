@@ -1,0 +1,63 @@
+# SPDX-FileCopyrightText: 2026 TwinOdometer Contributors
+# SPDX-License-Identifier: Apache-2.0
+version = 1
+
+[[annotations]]
+path = ["data/open_weights_health_records.json", "data/source_notice.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Open Science Foundation (Opening Science)"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["data/twinllm_fhir_fixtures/**"]
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 Open Science Foundation (Opening Science)", "The MITRE Corporation"]
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["data/provenance.json", "results/**", "*.json", "*.svg"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 TwinOdometer Contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["LICENSE", "NOTICE", "CITATION.cff"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 TwinOdometer Contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["data/twinllm_fhir_fixtures/patient-1.json", "data/twinllm_fhir_fixtures/patient-2.json", "data/twinllm_fhir_fixtures/patient-3.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Open Science Foundation (Opening Science)"
+SPDX-License-Identifier = "Apache-2.0 AND MIT"
+
+[[annotations]]
+path = ["data/tang_lab_unfiltered_300.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Tang-Lab-Rutgers health-twin-disclosure-audit contributors"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["data/open_weights_health_config.json", "data/open_weights_health_privacy_84.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Open Science Foundation (Opening Science)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["data/qwen3_06b_privacy84_raw.json", "data/qwen3_06b_multiturn_nl.json", "data/gemma4_e4b_multiturn_nl.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 TwinOdometer Contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["src/**/*.py", "scripts/**/*.py", "tests/**/*.py", "tests/**/*.mjs", "data/__init__.py"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 TwinOdometer Contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["docs/**/*.html"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 TwinOdometer Contributors"
+SPDX-License-Identifier = "CC-BY-4.0"

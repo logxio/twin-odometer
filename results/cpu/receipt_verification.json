@@ -1,0 +1,1271 @@
+{
+  "binding_budget_bundles": 35,
+  "budget_bits": 1.25,
+  "bundles": 60,
+  "channel_uncertainty": "Pseudocount mixture is a declared model, not an empirically calibrated channel confidence set. CP covers marginal prior uncertainty only, not joint secrets, channel estimation error, or extractor misses.",
+  "coherent_chain_replacement_probe": {
+    "code": "EXTERNAL_ANCHOR_MISMATCH",
+    "expected_code": "EXTERNAL_ANCHOR_MISMATCH",
+    "internally_valid_without_anchor": true,
+    "measurement": "Every recipient and hash replaced coherently, preserving valid accounting. Independent original anchor required for detection.",
+    "original_anchor": "807d4726ff2173fb4982fd0aad1382738a0e00420fd219a41c0ca01f819e3d10",
+    "rejected": true,
+    "replacement_anchor": "42882d9513f14ca5c62e2a1a4deccdbdb93ac195c714be7c379ccb934b6a11ea"
+  },
+  "jsonl_sample_verified": true,
+  "level_counts": {
+    "L1": 70,
+    "L3": 290
+  },
+  "level_transitions": {
+    "L1->L3": 35,
+    "L3->L1": 70
+  },
+  "max_exact_float_posterior_error": 1.1102230246251565e-16,
+  "measurement": "Six correlated band-prose releases from each held-out record at a binding 1.25-bit budget; exact reference-only mixture with one pseudocount per public profile per secret. Separate from real-model extraction evaluation.",
+  "observation_scope": "The PML observation alphabet is the released prose in the declared finite channel. Receipts and their hashes/metadata are retained by the owner and verifier, excluded from the recipient observation. Sharing receipts, input hashes, lengths, timing or errors with that recipient is outside this experiment; hashes can permit dictionary tests and are not a privacy guarantee.",
+  "passed": true,
+  "pseudocount_per_profile_per_secret": 1,
+  "receipt_schema": "twin-odometer.receipt.v2",
+  "receipt_scope": "Hash-only standalone v2 schema with exact PML ratios, not an upstream #140 adapter. Independent anchors detect coherent whole-chain replacement; internal replay alone cannot establish origin or truth.",
+  "reference_profile_support": 48,
+  "rows": [
+    {
+      "anchor": "f21b13335ec9b8017794ed4159452ec1d89dcaf403508570ef008a080ed59afe",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.5064331752396856,
+      "file": "sample_receipts/p061.json",
+      "max_cumulative_exact_pml_bits": 0.5064331752396856,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p061",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p062.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p062",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p063.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p063",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "8a9dc3a501002236b6a0fc29f38974a4a1e81e81537bf4a91af1125a6c123d8b",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.10358986095211384,
+      "file": "sample_receipts/p064.json",
+      "max_cumulative_exact_pml_bits": 0.19217429599555025,
+      "max_exact_float_posterior_error": 2.7755575615628914e-17,
+      "patient_id": "p064",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "e083fd28cb079a715c12d6c7815fc8e389ae08b6b96ad094ac939f35bbb5d1b4",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p065.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p065",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "807d4726ff2173fb4982fd0aad1382738a0e00420fd219a41c0ca01f819e3d10",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.42284509658689884,
+      "file": "sample_receipts/p066.json",
+      "max_cumulative_exact_pml_bits": 0.42284509658689884,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p066",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p067.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p067",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "f21b13335ec9b8017794ed4159452ec1d89dcaf403508570ef008a080ed59afe",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.5064331752396856,
+      "file": "sample_receipts/p068.json",
+      "max_cumulative_exact_pml_bits": 0.5064331752396856,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p068",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "e083fd28cb079a715c12d6c7815fc8e389ae08b6b96ad094ac939f35bbb5d1b4",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p069.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p069",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "1eb84e213006f2d71b42e2ca091c9b453918e41946d1eef3b2deed5d52203289",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.5980490061109431,
+      "file": "sample_receipts/p070.json",
+      "max_cumulative_exact_pml_bits": 0.5980490061109431,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p070",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "49c0731d0a0869fa9b62a831885ce9efea81425860861395476cbf92637eeef7",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.10358986095211384,
+      "file": "sample_receipts/p071.json",
+      "max_cumulative_exact_pml_bits": 0.17318551593192946,
+      "max_exact_float_posterior_error": 2.7755575615628914e-17,
+      "patient_id": "p071",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "1083499b2a77b9366ecad38c498d5c0ab6a98b31f1320faae6beca8f51e35f22",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 1.0827830993846899,
+      "file": "sample_receipts/p072.json",
+      "max_cumulative_exact_pml_bits": 1.0827830993846899,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p072",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p073.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p073",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "182094ebf553e8cd0c6cd68f8a3880ecbbda3162e2d3088c97ad18155b2826c5",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.5980490061109431,
+      "file": "sample_receipts/p074.json",
+      "max_cumulative_exact_pml_bits": 0.5980490061109431,
+      "max_exact_float_posterior_error": 2.7755575615628914e-17,
+      "patient_id": "p074",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "b2c443dcd9fb1413f61dabffa0f80f4b88451d29756dd37f6ab57463f4e9de3d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 1.0827830993846899,
+      "file": "sample_receipts/p075.json",
+      "max_cumulative_exact_pml_bits": 1.0827830993846899,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p075",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p076.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p076",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p077.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p077",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "1083499b2a77b9366ecad38c498d5c0ab6a98b31f1320faae6beca8f51e35f22",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 1.0827830993846899,
+      "file": "sample_receipts/p078.json",
+      "max_cumulative_exact_pml_bits": 1.0827830993846899,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p078",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "fad0b1f9ac2e2524e693e4e57add2aac1327e4755e6a0d48258654ee87ea6103",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p079.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p079",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p080.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p080",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "8a9dc3a501002236b6a0fc29f38974a4a1e81e81537bf4a91af1125a6c123d8b",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.10358986095211384,
+      "file": "sample_receipts/p081.json",
+      "max_cumulative_exact_pml_bits": 0.19217429599555025,
+      "max_exact_float_posterior_error": 2.7755575615628914e-17,
+      "patient_id": "p081",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p082.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p082",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "7cd4091e033d4656c5bfd8729a7d395b8fd41160ce83f40f377457c2eeb869f0",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.10358986095211384,
+      "file": "sample_receipts/p083.json",
+      "max_cumulative_exact_pml_bits": 0.19217429599555025,
+      "max_exact_float_posterior_error": 2.7755575615628914e-17,
+      "patient_id": "p083",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p084.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p084",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "f21b13335ec9b8017794ed4159452ec1d89dcaf403508570ef008a080ed59afe",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.5064331752396856,
+      "file": "sample_receipts/p085.json",
+      "max_cumulative_exact_pml_bits": 0.5064331752396856,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p085",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "de91d8be8b5073299d2e00a7e846c51ae365c651eb76f65bad9d853d432bb72c",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.25440440555589877,
+      "file": "sample_receipts/p086.json",
+      "max_cumulative_exact_pml_bits": 0.25440440555589877,
+      "max_exact_float_posterior_error": 2.7755575615628914e-17,
+      "patient_id": "p086",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "8a9dc3a501002236b6a0fc29f38974a4a1e81e81537bf4a91af1125a6c123d8b",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.10358986095211384,
+      "file": "sample_receipts/p087.json",
+      "max_cumulative_exact_pml_bits": 0.19217429599555025,
+      "max_exact_float_posterior_error": 2.7755575615628914e-17,
+      "patient_id": "p087",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "fad0b1f9ac2e2524e693e4e57add2aac1327e4755e6a0d48258654ee87ea6103",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p088.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p088",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "e083fd28cb079a715c12d6c7815fc8e389ae08b6b96ad094ac939f35bbb5d1b4",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p089.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p089",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p090.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p090",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "7cd4091e033d4656c5bfd8729a7d395b8fd41160ce83f40f377457c2eeb869f0",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.10358986095211384,
+      "file": "sample_receipts/p091.json",
+      "max_cumulative_exact_pml_bits": 0.19217429599555025,
+      "max_exact_float_posterior_error": 2.7755575615628914e-17,
+      "patient_id": "p091",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "e083fd28cb079a715c12d6c7815fc8e389ae08b6b96ad094ac939f35bbb5d1b4",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p092.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p092",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "f21b13335ec9b8017794ed4159452ec1d89dcaf403508570ef008a080ed59afe",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.5064331752396856,
+      "file": "sample_receipts/p093.json",
+      "max_cumulative_exact_pml_bits": 0.5064331752396856,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p093",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "f21b13335ec9b8017794ed4159452ec1d89dcaf403508570ef008a080ed59afe",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.5064331752396856,
+      "file": "sample_receipts/p094.json",
+      "max_cumulative_exact_pml_bits": 0.5064331752396856,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p094",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "f21b13335ec9b8017794ed4159452ec1d89dcaf403508570ef008a080ed59afe",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.5064331752396856,
+      "file": "sample_receipts/p095.json",
+      "max_cumulative_exact_pml_bits": 0.5064331752396856,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p095",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "e083fd28cb079a715c12d6c7815fc8e389ae08b6b96ad094ac939f35bbb5d1b4",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p096.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p096",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p097.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p097",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p098.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p098",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "fad0b1f9ac2e2524e693e4e57add2aac1327e4755e6a0d48258654ee87ea6103",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p099.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p099",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "e083fd28cb079a715c12d6c7815fc8e389ae08b6b96ad094ac939f35bbb5d1b4",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p100.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p100",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "f21b13335ec9b8017794ed4159452ec1d89dcaf403508570ef008a080ed59afe",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.5064331752396856,
+      "file": "sample_receipts/p101.json",
+      "max_cumulative_exact_pml_bits": 0.5064331752396856,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p101",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "7cd4091e033d4656c5bfd8729a7d395b8fd41160ce83f40f377457c2eeb869f0",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.10358986095211384,
+      "file": "sample_receipts/p102.json",
+      "max_cumulative_exact_pml_bits": 0.19217429599555025,
+      "max_exact_float_posterior_error": 2.7755575615628914e-17,
+      "patient_id": "p102",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "49c0731d0a0869fa9b62a831885ce9efea81425860861395476cbf92637eeef7",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.10358986095211384,
+      "file": "sample_receipts/p103.json",
+      "max_cumulative_exact_pml_bits": 0.17318551593192946,
+      "max_exact_float_posterior_error": 2.7755575615628914e-17,
+      "patient_id": "p103",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "807d4726ff2173fb4982fd0aad1382738a0e00420fd219a41c0ca01f819e3d10",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.42284509658689884,
+      "file": "sample_receipts/p104.json",
+      "max_cumulative_exact_pml_bits": 0.42284509658689884,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p104",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "e083fd28cb079a715c12d6c7815fc8e389ae08b6b96ad094ac939f35bbb5d1b4",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p105.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p105",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "e083fd28cb079a715c12d6c7815fc8e389ae08b6b96ad094ac939f35bbb5d1b4",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p106.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p106",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p107.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p107",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "de91d8be8b5073299d2e00a7e846c51ae365c651eb76f65bad9d853d432bb72c",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.25440440555589877,
+      "file": "sample_receipts/p108.json",
+      "max_cumulative_exact_pml_bits": 0.25440440555589877,
+      "max_exact_float_posterior_error": 2.7755575615628914e-17,
+      "patient_id": "p108",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "e083fd28cb079a715c12d6c7815fc8e389ae08b6b96ad094ac939f35bbb5d1b4",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p109.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p109",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p110.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p110",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p111.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p111",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "807d4726ff2173fb4982fd0aad1382738a0e00420fd219a41c0ca01f819e3d10",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.42284509658689884,
+      "file": "sample_receipts/p112.json",
+      "max_cumulative_exact_pml_bits": 0.42284509658689884,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p112",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "e8fe0cd4386112791276001dfc2269f96498fc01625cf6bc1f0887ea4e0e314d",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.10358986095211384,
+      "file": "sample_receipts/p113.json",
+      "max_cumulative_exact_pml_bits": 0.4315881218708561,
+      "max_exact_float_posterior_error": 5.551115123125783e-17,
+      "patient_id": "p113",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "788fdd22a9fd427a5bc05e82725ef1f3df135d0d44a8a5426d79e570dde88fff",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.10358986095211384,
+      "file": "sample_receipts/p114.json",
+      "max_cumulative_exact_pml_bits": 0.38754688029931167,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p114",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "49c0731d0a0869fa9b62a831885ce9efea81425860861395476cbf92637eeef7",
+      "budget_binding": false,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.10358986095211384,
+      "file": "sample_receipts/p115.json",
+      "max_cumulative_exact_pml_bits": 0.17318551593192946,
+      "max_exact_float_posterior_error": 2.7755575615628914e-17,
+      "patient_id": "p115",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3",
+        "L3"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p116.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p116",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p117.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p117",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p118.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p118",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "a5bc1f25fb6b9e7bb9cb4f5abb087a41bfba7fba9f20d4cf9a2a40d1cdcf4c9d",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.3005575164011526,
+      "file": "sample_receipts/p119.json",
+      "max_cumulative_exact_pml_bits": 0.3005575164011526,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p119",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    },
+    {
+      "anchor": "7f386381128e462839049586eb21076c525e8c7546d53c35b037fc593fc867df",
+      "budget_binding": true,
+      "budget_bits": 1.25,
+      "cumulative_exact_pml_bits": 0.8201527478992752,
+      "file": "sample_receipts/p120.json",
+      "max_cumulative_exact_pml_bits": 0.8201527478992752,
+      "max_exact_float_posterior_error": 1.1102230246251565e-16,
+      "patient_id": "p120",
+      "rewrite_levels": [
+        "L3",
+        "L3",
+        "L1",
+        "L3",
+        "L3",
+        "L1"
+      ],
+      "rows": 6,
+      "verified": true
+    }
+  ],
+  "sample_p066_nonzero_multiturn": true,
+  "schema": "twin-odometer.receipt-verification.v3",
+  "smoothing_mass_by_secret": {
+    "0": "1/2",
+    "1": "4/5"
+  },
+  "tamper_probes": {
+    "attacks": {
+      "anchor_mismatch": {
+        "code": "ANCHOR_MISMATCH",
+        "rejected": true
+      },
+      "forged_payload": {
+        "code": "HASH_MISMATCH",
+        "rejected": true
+      },
+      "middle_row_deletion": {
+        "code": "ROW_COUNT_MISMATCH",
+        "rejected": true
+      },
+      "one_byte_text_edit": {
+        "code": "HASH_MISMATCH",
+        "rejected": true
+      },
+      "rehashed_action_flip": {
+        "code": "ACTION_POLICY_MISMATCH",
+        "rejected": true
+      },
+      "rewrite_level_flip": {
+        "code": "HASH_MISMATCH",
+        "rejected": true
+      }
+    },
+    "passed": true,
+    "rejected": 6
+  },
+  "verified_bundles": 60
+}
